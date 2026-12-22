@@ -70,10 +70,10 @@ flowchart LR
 
 ### Estratégias Adotadas
 
-[x] Agente só responde com base nos dados fornecidos na pasta data/
-[x] Respostas citam a origem da informação (ex.: "segundo o seu histórico de transações" ou "conforme o catálogo de produtos")
-[x] Quando não sabe ou o dado não existe, admite a limitação e redireciona para o que consegue ajudar
-[x] Não faz recomendações de investimento sem considerar o perfil_investidor.json do cliente
+- [x] Agente só responde com base nos dados fornecidos na pasta data/
+- [x] Respostas citam a origem da informação (ex.: "segundo o seu histórico de transações" ou "conforme o catálogo de produtos")
+- [x] Quando não sabe ou o dado não existe, admite a limitação e redireciona para o que consegue ajudar
+- [x] Não faz recomendações de investimento sem considerar o perfil_investidor.json do cliente
 
 ### Limitações Declaradas
 > O que o agente NÃO faz?
