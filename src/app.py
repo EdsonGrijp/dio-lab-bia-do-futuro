@@ -52,4 +52,7 @@ def carregar_contexto() -> str:
         partes.append(f"### transacoes.csv\n{df_t.to_csv(index=False)}")
 
     historico_path = DATA_DIR / "historico_atendimento.csv"
-    if historico
+    if historico_path.exists():
+    df_h = pd.read_csv(historico_path)
+    partes.append(f"### historico_atendimento.csv\n{df_h.to_csv(index=False)}")
+
